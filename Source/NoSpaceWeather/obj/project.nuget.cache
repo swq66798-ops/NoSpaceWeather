@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "8Sa25RnyO8s=",
+  "success": true,
+  "projectFilePath": "d:\\dev\\NoSpaceWeather\\Source\\NoSpaceWeather\\NoSpaceWeather.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\swq66\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\swq66\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

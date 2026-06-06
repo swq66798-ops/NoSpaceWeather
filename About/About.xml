@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>No Space Weather</name>
+  <author>Author</author>
+  <packageId>Author.NoSpaceWeather</packageId>
+  <supportedVersions>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Disables weather on space maps. Includes a mod setting to toggle this feature. Optimized for performance.</description>
+</ModMetaData>
