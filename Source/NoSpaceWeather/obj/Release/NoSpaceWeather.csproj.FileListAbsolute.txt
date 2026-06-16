@@ -1,0 +1,10 @@
+d:\dev\NoSpaceWeather\Assemblies\NoSpaceWeather.dll
+d:\dev\NoSpaceWeather\Assemblies\NoSpaceWeather.pdb
+d:\dev\NoSpaceWeather\Source\NoSpaceWeather\obj\Release\NoSpaceWeather.csproj.AssemblyReference.cache
+d:\dev\NoSpaceWeather\Source\NoSpaceWeather\obj\Release\NoSpaceWeather.GeneratedMSBuildEditorConfig.editorconfig
+d:\dev\NoSpaceWeather\Source\NoSpaceWeather\obj\Release\NoSpaceWeather.AssemblyInfoInputs.cache
+d:\dev\NoSpaceWeather\Source\NoSpaceWeather\obj\Release\NoSpaceWeather.AssemblyInfo.cs
+d:\dev\NoSpaceWeather\Source\NoSpaceWeather\obj\Release\NoSpaceWeather.csproj.CoreCompileInputs.cache
+d:\dev\NoSpaceWeather\Source\NoSpaceWeather\obj\Release\NoSpaceWeather.sourcelink.json
+d:\dev\NoSpaceWeather\Source\NoSpaceWeather\obj\Release\NoSpaceWeather.dll
+d:\dev\NoSpaceWeather\Source\NoSpaceWeather\obj\Release\NoSpaceWeather.pdb

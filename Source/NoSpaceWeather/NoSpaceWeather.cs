@@ -60,7 +60,7 @@ namespace NoSpaceWeather
             if (IsSpaceMap(map))
             {
                 // If the new weather is not clear/space weather, block it
-                if (newWeather != null && newWeather.defName != "Clear" && newWeather.defName != "OuterSpaceWeather")
+                if (newWeather != null && newWeather.defName != "Clear" && newWeather.defName != "OuterSpaceWeather" && newWeather.defName != "Orbit")
                 {
                     return false;
                 }
@@ -95,9 +95,11 @@ namespace NoSpaceWeather
 
             if (WeatherManager_TransitionTo_Patch.IsSpaceMap(map))
             {
-                if (__instance.curWeather != null && __instance.curWeather.defName != "Clear" && __instance.curWeather.defName != "OuterSpaceWeather")
+                string targetWeatherName = map.Biome.defName == "Orbit" ? "Orbit" : "OuterSpaceWeather";
+
+                if (__instance.curWeather != null && __instance.curWeather.defName != "Clear" && __instance.curWeather.defName != targetWeatherName)
                 {
-                    WeatherDef clearWeather = DefDatabase<WeatherDef>.GetNamedSilentFail("OuterSpaceWeather") ?? WeatherDefOf.Clear;
+                    WeatherDef clearWeather = DefDatabase<WeatherDef>.GetNamedSilentFail(targetWeatherName) ?? DefDatabase<WeatherDef>.GetNamedSilentFail("OuterSpaceWeather") ?? WeatherDefOf.Clear;
                     __instance.TransitionTo(clearWeather);
                 }
             }
